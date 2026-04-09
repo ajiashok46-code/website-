@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #050505;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+#canvas3d {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1; /* Sits behind the text */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 4rem;
+    position: fixed;
+    width: 100%;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+}
+
+.intro h1 {
+    font-size: 5rem;
+    letter-spacing: -2px;
+    margin-bottom: 1rem;
+}
+
+.intro p {
+    max-width: 400px;
+    line-height: 1.6;
+    color: #aaa;
+}
+
+.cta {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 1rem 2rem;
+    margin-top: 2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta:hover {
+    background: #fff;
+    color: #000;
+}
